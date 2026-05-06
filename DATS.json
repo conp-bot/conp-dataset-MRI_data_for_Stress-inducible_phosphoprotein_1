@@ -1,24 +1,86 @@
 {
-    "@context": "https://schema.org/",
-    "@type": "Dataset",
-    "name": "MRI data for Stress-inducible phosphoprotein 1 regulates alpha-synuclein pathology",
+    "title": "MRI data for Stress-inducible phosphoprotein 1 regulates alpha-synuclein pathology",
     "description": "MRI imaging data investigating the role of STIP1 in alpha-synuclein spreading, aggregation, and toxicity in vivo.",
-    "identifier": "10.5281/zenodo.6620797",
-    "creator": [
-        {"name": "Rachel E. Lackie"},
-        {"name": "Marco A.M. Prado"},
-        {"name": "Vania F. Prado"}
-    ],
-    "license": "CC-BY-4.0",
-    "version": "1.0.0",
-    "datePublished": "2022-06-07",
-    "url": "https://zenodo.org/records/6620797",
-    "keywords": ["neuroscience", "MRI", "alpha-synuclein"],
-    "distribution": [
+    "identifier": {
+        "identifier": "https://doi.org/10.5281/zenodo.6620797",
+        "identifierSource": "DOI"
+    },
+    "creators": [
         {
-            "access": {"landingPage": "https://zenodo.org/records/6620797"},
+            "name": "Rachel E. Lackie"
+        },
+        {
+            "name": "Marco A.M. Prado"
+        },
+        {
+            "name": "Vania F. Prado"
+        }
+    ],
+    "version": "1.0.0",
+    "licenses": [
+        {
+            "name": "CC-BY-4.0"
+        }
+    ],
+    "keywords": [
+        {
+            "value": "neuroscience"
+        },
+        {
+            "value": "MRI"
+        },
+        {
+            "value": "alpha-synuclein"
+        }
+    ],
+    "distributions": [
+        {
+            "access": {
+                "landingPage": "https://zenodo.org/records/6620797"
+            },
             "size": 697.72,
-            "unit": {"value": "MB"}
+            "unit": {
+                "value": "MB"
+            },
+            "formats": [
+                "MNC",
+                "CSV",
+                "TXT"
+            ]
+        }
+    ],
+    "extraProperties": [
+        {
+            "category": "CONP_status",
+            "values": [
+                {
+                    "value": "external"
+                }
+            ]
+        },
+        {
+            "category": "subjects",
+            "values": [
+                {
+                    "value": "unknown"
+                }
+            ]
+        },
+        {
+            "category": "files",
+            "values": [
+                {
+                    "value": "47"
+                }
+            ]
+        }
+    ],
+    "types": [
+        {
+            "information": {
+                "value": "MRI"
+            }
         }
     ]
 }
+
