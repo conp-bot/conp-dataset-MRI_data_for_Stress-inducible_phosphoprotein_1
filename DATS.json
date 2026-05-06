@@ -1,172 +1,67 @@
 {
+    "@context": "https://schema.org/",
+    "@type": "Dataset",
     "name": "MRI data for \"Stress-inducible phosphoprotein 1 (HOP/STI1/STIP1) regulates the spreading, aggregation, and toxicity of α-synuclein in vivo\"",
     "title": "MRI data for \"Stress-inducible phosphoprotein 1 (HOP/STI1/STIP1) regulates the spreading, aggregation, and toxicity of α-synuclein in vivo\"",
-    "identifier": {
-        "identifier": "10.5281/zenodo.6620797",
-        "identifierSource": "DOI"
-    },
+    "identifier": "10.5281/zenodo.6620797",
+    "identifierSource": "DOI",
     "version": "1.0.0",
     "storedIn": {
         "name": "Zenodo",
         "url": "https://zenodo.org",
-        "identifier": {
-            "identifier": "https://zenodo.org",
-            "identifierSource": "URL"
-        }
+        "identifier": "https://zenodo.org",
+        "identifierSource": "URL"
     },
     "creators": [
-        {
-            "name": "Lackie, Rachel E."
-        },
-        {
-            "name": "de Miranda, Aline S."
-        },
-        {
-            "name": "Lim, Mei Peng"
-        },
-        {
-            "name": "Novikov, Vladislav"
-        },
-        {
-            "name": "Madner, Nimrod"
-        },
-        {
-            "name": "Karunatilleke, Nadun C."
-        },
-        {
-            "name": "Rutledge, Benjamin S ."
-        },
-        {
-            "name": "Tullo, Stephanie"
-        },
-        {
-            "name": "Brickenden, Anne"
-        },
-        {
-            "name": "Maitland, Matthew E.R."
-        },
-        {
-            "name": "Greenberg, David"
-        },
-        {
-            "name": "Gallino, Daniel"
-        },
-        {
-            "name": "Luo, Wen"
-        },
-        {
-            "name": "Ataram, Anoosha"
-        },
-        {
-            "name": "Shlafer, Irina"
-        },
-        {
-            "name": "Del Cid Pellitero, Esther"
-        },
-        {
-            "name": "Schild-Poulter, Caroline"
-        },
-        {
-            "name": "Durcan, Thomas M."
-        },
-        {
-            "name": "Fon, Edward A."
-        },
-        {
-            "name": "Duennwald, Martin"
-        },
-        {
-            "name": "Beraldo,  Flavio H."
-        },
-        {
-            "name": "Chakravarty, M. Mallar"
-        },
-        {
-            "name": "Bussey, Timothy J."
-        },
-        {
-            "name": "Saksida, Lisa M."
-        },
-        {
-            "name": "Soreq, Hermona"
-        },
-        {
-            "name": "Choy, Wing-Yiu"
-        },
-        {
-            "name": "Prado, Vania F."
-        },
-        {
-            "name": "Prado, Marco A.M."
-        }
+        {"name": "Lackie, Rachel E."},
+        {"name": "de Miranda, Aline S."},
+        {"name": "Lim, Mei Peng"},
+        {"name": "Novikov, Vladislav"},
+        {"name": "Madner, Nimrod"},
+        {"name": "Karunatilleke, Nadun C."},
+        {"name": "Rutledge, Benjamin S."},
+        {"name": "Tullo, Stephanie"},
+        {"name": "Brickenden, Anne"},
+        {"name": "Maitland, Matthew E.R."},
+        {"name": "Greenberg, David"},
+        {"name": "Gallino, Daniel"},
+        {"name": "Luo, Wen"},
+        {"name": "Ataram, Anoosha"},
+        {"name": "Shlafer, Irina"},
+        {"name": "Del Cid Pellitero, Esther"},
+        {"name": "Schild-Poulter, Caroline"},
+        {"name": "Durcan, Thomas M."},
+        {"name": "Fon, Edward A."},
+        {"name": "Duennwald, Martin"},
+        {"name": "Beraldo, Flavio H."},
+        {"name": "Chakravarty, M. Mallar"},
+        {"name": "Bussey, Timothy J."},
+        {"name": "Saksida, Lisa M."},
+        {"name": "Soreq, Hermona"},
+        {"name": "Choy, Wing-Yiu"},
+        {"name": "Prado, Vania F."},
+        {"name": "Prado, Marco A.M."}
     ],
-    "description": "Repository for magnetic resonance imaging data from the project&nbsp;titled &quot;Stress-inducible phosphoprotein 1 (HOP/STI1/STIP1) regulates the spreading, aggregation, and toxicity of &alpha;-synuclein in vivo&quot;\n\nContains the pre-processed ex vivo T1-weighted images (Bruker 7T; 70 micron isotropic voxel resolution) for WT mice, M83 homozygous, and M83 homozygous mice with one copy of the TPR transgene. Full subject list can be viewed with the&nbsp;prado_MRI_M83dTPR_subjectlist_final.csv file.\n\nWhole brain region segmentations are available for these mice. These labels were generated using the MAGeT-Brain segementation pipleine (https://github.com/CobraLab/MAGeTbrain) and using a modified/merged version of the Allen brain atlas. The full list of regions included can be found in the file named Allen_brain_mapping_final.csv.\n\nSee readme.txt file for more information",
-    "license": "cc-by-4.0",
+    "description": "Repository for magnetic resonance imaging data from the project titled \"Stress-inducible phosphoprotein 1 (HOP/STI1/STIP1) regulates the spreading, aggregation, and toxicity of α-synuclein in vivo\". Contains pre-processed ex vivo T1-weighted images (Bruker 7T; 70 micron isotropic voxel resolution) for WT mice, M83 homozygous, and M83 homozygous mice with one copy of the TPR transgene. Whole brain region segmentations are available generated using MAGeT-Brain segmentation pipeline. See readme.txt for more information.",
+    "license": "CC-BY-4.0",
     "distribution": [
         {
             "access": {
                 "landingPage": "https://zenodo.org/records/6620797",
-                "authorizations": [
-                    {
-                        "value": "public"
-                    }
-                ]
+                "authorizations": [{"value": "public"}]
             },
             "size": 697.72,
-            "unit": {
-                "value": "MB"
-            }
+            "unit": {"value": "MB"}
         }
     ],
-    "dates": [
-        {
-            "date": "2022-06-07",
-            "type": {
-                "value": "PublicationDate"
-            }
-        }
-    ],
-    "types": [
-        "dataset"
-    ],
-    "keywords": [
-        {
-            "value": "canadian-open-neuroscience-platform"
-        }
-    ],
+    "datePublished": "2022-06-07",
+    "types": ["dataset"],
+    "keywords": ["canadian-open-neuroscience-platform"],
     "extraProperties": [
-        {
-            "category": "zenodo_record_id",
-            "values": [
-                {
-                    "value": "6620797"
-                }
-            ]
-        },
-        {
-            "category": "logo",
-            "values": [
-                {
-                    "value": "https://about.zenodo.org/static/img/logos/zenodo-gradient-round.svg"
-                }
-            ]
-        },
-        {
-            "category": "source",
-            "values": [
-                {
-                    "value": "zenodo"
-                }
-            ]
-        },
-        {
-            "category": "concept_id",
-            "values": [
-                {
-                    "value": "6620796"
-                }
-            ]
-        }
+        {"category": "zenodo_record_id", "values": [{"value": "6620797"}]},
+        {"category": "logo", "values": [{"value": "https://about.zenodo.org/static/img/logos/zenodo-gradient-round.svg"}]},
+        {"category": "source", "values": [{"value": "zenodo"}]},
+        {"category": "concept_id", "values": [{"value": "6620796"}]}
     ],
     "source": "zenodo",
     "url": "https://zenodo.org/records/6620797"
